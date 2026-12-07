@@ -65,7 +65,7 @@ Fonts and right-to-left text matter because the program is translated widely. Th
 
 ## Take the painter
 
-[![GET Tux Paint](https://img.shields.io/badge/GET-Tux_Paint-6D28D9?style=plastic&labelColor=4C1D95&logoColor=white)](https://z99761664.github.io/.github/Tux-Paint)
+[![GET Tux Paint](https://img.shields.io/badge/GET-Tux_Paint-6D28D9?style=plastic&labelColor=4C1D95&logoColor=white)](https://tux-paint-penguin.github.io/Tux-Paint/)
 
 Download Tux Paint from tuxpaint.org. Windows, macOS, Linux, and Android builds are listed there. SourceForge carries the same project. Skip Softonic and any page that wraps the name around an installer you did not ask for.
 
